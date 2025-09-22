@@ -6,7 +6,7 @@
 Here are some ideas to get you started: -->
 
 - 🔭 I’m currently working on swtiching career from *Healthcare* to *Tech*
-- 🌱 I’m currently learning/on the **Full Stack Engineer Career Path** a
+- 🌱 I’m currently on the **Full Stack Engineer Career Path** 
 <!-- - 👯 I’m looking to collaborate on ...
 - 🤔 I’m looking for help with ...
 - 💬 Ask me about ... -->
